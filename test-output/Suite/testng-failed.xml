@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="testpkg.checkouttest">
+        <methods>
+          <include name="teardown"/>
+          <include name="checkoutbuttonverification"/>
+          <include name="specialcharinfirstname"/>
+          <include name="setupPages"/>
+          <include name="carticonclick"/>
+          <include name="numberinfirstname"/>
+          <include name="numberinlastname"/>
+          <include name="specialcharinlastname"/>
+          <include name="guestmodeverification"/>
+          <include name="browser_launch"/>
+          <include name="incorrectemailverification"/>
+        </methods>
+      </class> <!-- testpkg.checkouttest -->
+      <class name="testpkg.producttest">
+        <methods>
+          <include name="teardown"/>
+          <include name="dropdownverification"/>
+          <include name="checkboxverification"/>
+          <include name="browser_launch"/>
+          <include name="productselection"/>
+          <include name="setup"/>
+          <include name="productdetailstest"/>
+        </methods>
+      </class> <!-- testpkg.producttest -->
+      <class name="testpkg.logintest">
+        <methods>
+          <include name="teardown"/>
+          <include name="regbeforelogin"/>
+          <include name="browser_launch"/>
+          <include name="loginverification"/>
+        </methods>
+      </class> <!-- testpkg.logintest -->
+      <class name="testpkg.registertest">
+        <methods>
+          <include name="teardown"/>
+          <include name="lastnameverify"/>
+          <include name="setuppages"/>
+          <include name="browser_launch"/>
+          <include name="alphabetsinpostcode"/>
+          <include name="housenumberverification"/>
+          <include name="registerverify"/>
+          <include name="specialcharinfirstname"/>
+          <include name="specialcharinlastname"/>
+        </methods>
+      </class> <!-- testpkg.registertest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
